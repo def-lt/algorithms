@@ -31,3 +31,9 @@ flowchart TD
 Площадь: 15
 Периметр: 16
 ```
+
+## Скриншот
+
+Сборка и запуск с вводом `5 3`, VS Code, терминал PowerShell, Windows:
+
+![Запуск](screenshot.jpg)
