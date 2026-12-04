@@ -62,4 +62,4 @@ flowchart TD
 
 Сборка и запуски с `4096` и `0`, VS Code, терминал PowerShell, Windows:
 
-![Запуск](screenshot.jpg)
+![Запуск](screenshot.png)

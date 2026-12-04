@@ -36,4 +36,4 @@ flowchart TD
 
 Сборка и запуск с вводом `5 3`, VS Code, терминал PowerShell, Windows:
 
-![Запуск](screenshot.jpg)
+![Запуск](screenshot.png)

@@ -50,4 +50,4 @@ flowchart TD
 
 Сборка и три запуска: `7`, `-4`, `0`, VS Code, терминал PowerShell, Windows:
 
-![Запуск](screenshot.jpg)
+![Запуск](screenshot.png)

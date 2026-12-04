@@ -13,7 +13,7 @@
 
 Проект открыт в VS Code: слева проводник с папками ПЗ, справа код ПЗ 2.
 
-![VS Code](screenshot_vscode.jpg)
+![VS Code](screenshot_vscode.png)
 
 ## Почему VS Code
 
