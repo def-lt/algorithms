@@ -41,8 +41,7 @@ flowchart TD
 
 ## Код
 
-- C++: [main.cpp](main.cpp)
-- C#: [Program.cs](Program.cs)
+[main.cpp](main.cpp)
 
 ## Примеры работы
 
