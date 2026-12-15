@@ -3,3 +3,5 @@
 main
 bin/
 obj/
+numbers.txt
+result.txt
